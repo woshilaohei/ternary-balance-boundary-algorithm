@@ -105,7 +105,7 @@ Current LLM/agent technologies show structural imbalance: intelligence grows exp
 
 LLMs have evolved from passive Q&A tools to autonomous agents with planning, reasoning, and tool-call capabilities. Yet security threats (adversarial samples, jailbreaks, unauthorized control, privacy theft) are exploding.
 
-Stanford AI Index data: model capabilities improve every quarter; new attack variant emergence time压缩 to <72h. Traditional defense response gap widens.
+Stanford AI Index data: model capabilities improve every quarter; new attack variant emergence time compressed to <72h. Traditional defense response gap widens.
 
 Existing solutions (Llama Guard, ShieldGemma, etc.) are "external hanging" — humans write rules, attackers find holes, humans patch. This cannot follow AI capability evolution.
 
@@ -117,7 +117,7 @@ This paper proposes **Ternary Balance Evolution Theory**: a paradigm shift in AI
 
 | Dimension | Definition | Imbalance Manifestation |
 |----------|------------|----------------------------|
-| Intelligence Evolution | Model capability iteration (params, data, arch) | Unilateral超速 growth, attack industrialization (300%+ annual) |
+| Intelligence Evolution | Model capability iteration (params, data, arch) | Unilateral ultra-fast growth, attack industrialization (300%+ annual) |
 | Security Evolution | Defense rules, boundaries, detection iteration | Passive lag, 72h+ to update rules |
 | Rights Protection | User property/privacy/safety technical implementation | Legal-only, no bottom-layer tech |
 
@@ -435,7 +435,7 @@ Idle → [receive x_t] → Three-Defense Filter
 |--------|-------------------|-----|
 | Attack intercept rate | 34% | **96%** |
 | Variant ID latency | 72h+ | **<4h** |
-| User correction生效 | N/A | **Next interaction** |
+| User correction effective | N/A | **Next interaction** |
 
 ---
 
